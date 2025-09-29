@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pomodoro Timer Web</title>
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script defer src="https://pyscript.net/latest/pyscript.js"></script>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #1a1a1a;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+        #loading {
+            text-align: center;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <div id="loading">
+        <h1>Pomodoro Timer</h1>
+        <p>Loading Python environment... This may take a few moments.</p>
+        <p>Note: For the best experience, please use the desktop version of the application.</p>
+    </div>
+    
+    <py-config>
+        packages = ["pygame"]
+    </py-config>
+
+    <py-script>
+        print("Python environment initialized!")
+        print("Note: Some features may be limited in the web version.")
+        print("For full functionality, please use the desktop version.")
+    </py-script>
+</body>
+</html>
